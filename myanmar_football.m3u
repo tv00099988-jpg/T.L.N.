@@ -604,8 +604,9 @@ https://live05.wecile.app/live/08552895.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(g) Man Utd vs Brentford(မြန်မာအသံ)
 https://pull.fmp.live/live/live_63689_lud.m3u8?auth_key=1795886100-0-0-16db187a51337425069a80a69ee82717
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(g) Man Utd vs Brentford(test)
-https://xo.livexoapp2.workers.dev/api/public/stream?u=https%3A%2F%2Fwww.rtmpcdn.com%2Flive%2Ffenliu2.m3u8%7CUser-Agent%3DMozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36%26Referer%3Dhttp%3A%2F%2Fwww.fawanews.sc%2F%26Origin%3Dhttp%3A%2F%2Fwww.fawanews.sc&_hls_ts=1795880577232
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(g) Man Utd vs Brentford test
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
+https://www.rtmpcdn.com/live/fenliu2.m3u8|referer=http://www.fawanews.sc/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(g) Man Utd vs Brentford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
