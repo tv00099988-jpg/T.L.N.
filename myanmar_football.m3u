@@ -708,6 +708,9 @@ https://playback.livetl002.com/live/6afd3d6e53914a788517a0db.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(q) Toulouse vs Rennes
 https://gavang33.dev/_gv-live-feed/300523.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wxXjW5Pc/173041489.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Arsenal vs Man City(မြန်မာအသံ)
+https://pull.fmp.live/live/live_64000_lud.m3u8?auth_key=1795980990-0-0-88fbe5a2a361c512e531db1cd1567f6f
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wxXjW5Pc/173041489.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Arsenal vs Man City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz.domainkqt.cc/
@@ -716,7 +719,7 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz
 https://playback.livetl002.com/live/69aa9525f5ec459ae275b43f.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wxXjW5Pc/173041489.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Arsenal vs Man City
-https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1795935729-0-0-9bbd45f84726b9a1551401b25658408a
+https://pull.niur.live/live/stream-9912141_lhd.m3u8?txSecret=a0d3ccc4355c5854b12cc71859d3c07c&txTime=6b0ca232
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wxXjW5Pc/173041489.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Arsenal vs Man City
 https://gavang33.dev/_gv-live-feed/294335.m3u8
