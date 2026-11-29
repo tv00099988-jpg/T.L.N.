@@ -504,6 +504,9 @@ https://gavang33.dev/_gv-live-feed/306290.m3u8
 https://live05.wecile.app/live/07428422.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(e) Everton vs Liverpool
+https://pull.fmp.live/live/live_63892_lud.m3u8?auth_key=1795964347-0-0-bf655ca310fc7c3e75aa9b60964e25b3
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(e) Everton vs Liverpool
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz.domainkqt.cc/
 
