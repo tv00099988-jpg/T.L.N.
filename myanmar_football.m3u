@@ -491,6 +491,9 @@ https://live1.quickscoreboardz.com/live/channel16/playlist.m3u8?wsSecret=85abfe6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live1.quickscoreboardz.com/live/channel21/playlist.m3u8?wsSecret=8ca7aaf55acdcf93dd4af31ea53703fe&wsABSTime=1796480384|referer=https://xlz.domainkqt.cc/
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(d) Chelsea vs Liverpool(မြန်မာအသံ)
+https://pull.fmp.live/live/live_64571_lud.m3u8?auth_key=1796483569-0-0-e2f30db022d2e328bc9967ad4fa7031c
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(d) Chelsea vs Liverpool
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz.domainkqt.cc/
@@ -795,7 +798,7 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz
 https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796457257-0-0-d1f7979d5d448665bb3be7680fcd9b47
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8CnHV629/IMG-330aafa9-76c0-47ea-9341-cc8d92ad3f26.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Brentford vs Man City
-https://live-api.gavang33.fit/gavang-live/v1/stream/80fc057efca3d657064fdb64a94c77f7/media.m3u8
+https://live2.zktsva.app/live/294335.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8CnHV629/IMG-330aafa9-76c0-47ea-9341-cc8d92ad3f26.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Brentford vs Man City
 https://live05.wecile.app/live/08552895.m3u8
