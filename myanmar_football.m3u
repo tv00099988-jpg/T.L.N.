@@ -690,6 +690,9 @@ https://live05.wecile.app/live/41943555.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8|referer=https://xlz.domainkqt.cc/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Nottm Forest vs Brighton
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Nottm Forest vs Brighton
 https://live05.wecile.app/live/33982309.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Villarreal vs Real Sociedad
@@ -705,6 +708,9 @@ https://live05.wecile.app/live/02456966.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Eintracht Frankfurt vs Werder
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8|referer=https://xlz.domainkqt.cc/
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Eintracht Frankfurt vs Werder
+https://live-api.gavang33.fit/gavang-live/v1/stream/5d278bbe6606a89ab9ddfe3255fc3364/media.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(r) Eintracht Frankfurt vs Werder
 https://live05.wecile.app/live/78905744.m3u8
@@ -769,6 +775,9 @@ https://live05.wecile.app/live/18812304.m3u8
 https://live1.quickscoreboardz.com/live/channel8/playlist.m3u8?wsSecret=ce3d64790d6791e26181cef6568a394c&wsABSTime=1796483467|referer=https://xlz.domainkqt.cc/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(w) Paris FC vs Le Mans
+https://live-api.gavang33.fit/gavang-live/v1/stream/689567daf13a90f69f4b23ebd521cf34/media.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(w) Paris FC vs Le Mans
 https://live05.wecile.app/live/97885009.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(w) Strasbourg vs Lorient
@@ -786,11 +795,17 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz
 https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796457257-0-0-d1f7979d5d448665bb3be7680fcd9b47
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8CnHV629/IMG-330aafa9-76c0-47ea-9341-cc8d92ad3f26.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Brentford vs Man City
+https://live-api.gavang33.fit/gavang-live/v1/stream/80fc057efca3d657064fdb64a94c77f7/media.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8CnHV629/IMG-330aafa9-76c0-47ea-9341-cc8d92ad3f26.jpg" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Brentford vs Man City
 https://live05.wecile.app/live/08552895.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Barcelona vs Celta
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8|referer=https://xlz.domainkqt.cc/
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Barcelona vs Celta
+https://live2.zktsva.app/live/126492.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(x) Barcelona vs Celta
 https://live05.wecile.app/live/78905744.m3u8
