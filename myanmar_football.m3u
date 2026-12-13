@@ -469,6 +469,10 @@ http://10cac6b4.akadatel.com/iptv/E6RPBPN5RLBP5Z/32048/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://a12.kora-plus.li/live/dep.m3u8?token=ff82oU2J075BAYd44fIN5mMvtVU&exp=1797169092|referer=https://a16.kora-plus.li/
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zB8cgPp2/IMG-54f0dbb8-847d-4eaf-8d42-6ea47b332525.png" group-title="ယနေ့ည ပွဲစဥ်များ",(a) UFC Live 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
+https://dfffgfgd53785953867.pages.dev/main/secure/051387146c496f67f71f7445a3fc60e16482450599cf5f00e1e83af347211ab6/1797175258/espndeportes-usa.m3u8|referer=https://prodigyliquise.ddns.net/
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(a) T.L.N Football.Live Channel 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8|referer=https://xlz.domainkqt.cc/
