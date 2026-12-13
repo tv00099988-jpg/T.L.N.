@@ -473,9 +473,9 @@ https://a12.kora-plus.li/live/dep.m3u8?token=ff82oU2J075BAYd44fIN5mMvtVU&exp=179
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
 https://a16.kora-plus.mov/playlist/62511/a/caxi?token=QWhtyshLsNLLpLn3JtMwUTYoKqjv0WDYe1Ar9Eq2J10&exp=1797171349|referer=https://a16.kora-plus.li/
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/zB8cgPp2/IMG-54f0dbb8-847d-4eaf-8d42-6ea47b332525.png" group-title="ယနေ့ည ပွဲစဥ်များ",(a) UFC Live 2 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zB8cgPp2/IMG-54f0dbb8-847d-4eaf-8d42-6ea47b332525.png" group-title="ယနေ့ည ပွဲစဥ်များ",(a) UFC Live 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
-https://a16.kora-plus.li/live/espn2.m3u8?token=GI_Z1NY2jtaUhJgbgLnNxrghZC0&exp=1797172135|referer=https://a16.kora-plus.li/
+https://a14.kora-plus.li/live/skypl.m3u8?token=zlFXtvuqcMROzBqhH4dbqRQ-p2k&exp=1797173221|referer=https://a16.kora-plus.li/
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCnLnrsy/3068780-ico.png" group-title="ယနေ့ည ပွဲစဥ်များ",(a) T.L.N Football.Live Channel 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36
